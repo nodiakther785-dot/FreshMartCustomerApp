@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.sp
 
 private val Green = Color(0xFF16834A)
 private val Pale = Color(0xFFEAF7EF)
-private data class Product(val name: String, val unit: String, val price: Int, val emoji: String)
+ data class Product(val name: String, val unit: String, val price: Int, val emoji: String)
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
