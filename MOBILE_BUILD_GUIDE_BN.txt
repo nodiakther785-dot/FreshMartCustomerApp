@@ -1,0 +1,27 @@
+# FreshMart — Build APK using only an Android phone
+
+This project includes a GitHub Actions workflow that builds a debug APK in the cloud.
+You do not need Android Studio on your phone.
+
+## Steps (Chrome on Android)
+
+1. Extract this ZIP using your phone's Files app or a ZIP extractor.
+2. Sign in to GitHub in Chrome and create a new **public** repository named `FreshMartCustomerApp`.
+   (A public repository avoids needing to configure GitHub Actions permissions for this beginner demo.
+   Do not upload passwords, API keys, private customer data, or payment credentials.)
+3. On the new repository page, choose **Add file → Upload files**.
+4. Upload the *contents* of the extracted project folder (not the ZIP file itself).
+   Make sure `.github/workflows/build-apk.yml` is included. Commit the upload to `main`.
+5. Open the repository's **Actions** tab. If prompted, enable workflows.
+6. Open **Build FreshMart APK**. If it has not started, choose **Run workflow → Run workflow**.
+7. Wait for the run to finish with a green check. Open that run and scroll to **Artifacts**.
+8. Download `FreshMart-debug-APK`, extract the downloaded artifact ZIP, then tap `app-debug.apk` to install.
+9. If Android blocks installation, allow Chrome or your file manager to **Install unknown apps** for this one installation.
+
+## Notes
+
+- GitHub's mobile website layout can change; if a button is hidden, use Chrome's **Desktop site** option.
+- This is a debug/test APK, not a Play Store release.
+- The app is still a UI demo. Checkout does not process real payments, and there is no live database,
+  seller panel, delivery-person app, OTP, or live order tracking yet.
+- Do not publish personal data or secret credentials in a public repository.
